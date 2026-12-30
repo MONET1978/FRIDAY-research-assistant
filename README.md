@@ -60,7 +60,7 @@
 | 内容 | 位置 |
 |---|---|
 | 已安装 App | `~/Applications/FRIDAY.app` |
-| 项目源码 | 本目录 `FRIDAY/`；GitHub 仓库：<https://github.com/MONET1978/FRIDAY-research-assistant>（默认私有） |
+| 项目源码 | 本目录 `FRIDAY/`；GitHub 仓库：<https://github.com/MONET1978/FRIDAY-research-assistant>（公开） |
 | 模型与运行时 | 不随 Git 分发（约 1.2 GB）；运行 `./Scripts/fetch_resources.sh` 一键下载 |
 | 应用数据 / 档案 / 索引 | `~/Library/Application Support/FRIDAY/` |
 | 运行日志 | `~/Library/Application Support/FRIDAY/friday.log` |
