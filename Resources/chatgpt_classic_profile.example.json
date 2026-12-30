@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "Researcher",
+  "occupation": "科研工作者",
+  "details": "在这里填写你的研究方向、常用方法与偏好；也可以在“设置 → 个人档案”中编辑，或导入 ChatGPT 导出包。",
+  "memorySummary": [
+    "（示例档案）我是一名科研工作者，关注遥感、地理信息与机器学习。请用专业、简洁的方式回答，并在合适的时候说明依据。"
+  ],
+  "style": {
+    "base": "专业可靠",
+    "warmth": "减弱",
+    "enthusiasm": "减弱",
+    "headersAndLists": "减弱",
+    "emoji": "减弱",
+    "customInstructions": ""
+  },
+  "source": {
+    "app": "ChatGPT Classic",
+    "bundleId": "com.openai.chat",
+    "method": "示例档案（可替换为本地读取或导出包导入）",
+    "syncedAt": ""
+  },
+  "notes": "脱敏示例档案，不包含任何真实个人记忆。仓库中不包含真实档案文件。"
+}

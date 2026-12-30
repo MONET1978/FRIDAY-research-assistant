@@ -1,0 +1,84 @@
+# Kokoro v1.1-zh 科技与程序员高频英文补丁词典（Apache-2.0 / 无 espeak-ng 依赖）
+# 用法：在 --kokoro-lexicon 参数中逗号追加本文件路径
+api ˈ A p ˈ i ˈ I
+mcp ˈ ɛ m s ˈ i p ˈ i
+json ʤ ˈ A s ᵊ n
+cloudflare k l ˈ W d f l ˈ ɛ ɹ
+cpu s ˈ i p ˈ i j ˈ u
+gpu ʤ ˈ i p ˈ i j ˈ u
+npu ˈ ɛ n p ˈ i j ˈ u
+llm ˈ ɛ l ˈ ɛ l ˈ ɛ m
+asr ˈ A ˈ ɛ s ˈ ɑ ɹ
+tts t ˈ i t ˈ i ˈ ɛ s
+ocr ˈ O s ˈ i ˈ ɑ ɹ
+rag ɹ ˈ æ ɡ
+vad v ˈ i ˈ A d ˈ i
+sdk ˈ ɛ s d ˈ i k ˈ A
+cli s ˈ i ˈ ɛ l ˈ I
+gui ʤ ˈ i j ˈ u ˈ I
+url j ˈ u ˈ ɑ ɹ ˈ ɛ l
+http ˈ A ʧ t ˈ i t ˈ i p ˈ i
+https ˈ A ʧ t ˈ i t ˈ i p ˈ i ˈ ɛ s
+ssh ˈ ɛ s ˈ ɛ s ˈ A ʧ
+sql ˈ ɛ s k j ˈ u ˈ ɛ l
+nosql n ˈ O ˈ ɛ s k j ˈ u ˈ ɛ l
+yaml j ˈ æ m ə l
+toml t ˈ ɑ m ə l
+html ˈ A ʧ t ˈ i ˈ ɛ m ˈ ɛ l
+css s ˈ i ˈ ɛ s ˈ ɛ s
+github ɡ ˈ ɪ t h ˌ ʌ b
+gitlab ɡ ˈ ɪ t l ˌ æ b
+deepseek d ˈ i p s ˌ i k
+openai ˈ O p ᵊ n ˈ A ˈ I
+chatgpt ʧ ˈ æ t ʤ ˈ i p ˈ i t ˈ i
+gpt ʤ ˈ i p ˈ i t ˈ i
+claude k l ˈ ɔ d
+gemini ʤ ˈ ɛ m ɪ n ˌ I
+qwen k j ˈ u w ˌ ɛ n
+ollama ˈ O l ˈ ɑ m ə
+vllm v ˈ i ˈ ɛ l ˈ ɛ l ˈ ɛ m
+onnx ˈ ɑ n ˌ ɛ k s
+pytorch p ˈ I t ˌ ɔ ɹ ʧ
+huggingface h ˈ ʌ ɡ ɪ ŋ f ˌ A s
+modelscope m ˈ ɑ d ᵊ l s k ˌ O p
+k8s k ˈ A ˈ A t ˈ ɛ s
+kubernetes k ˌ u b ə ɹ n ˈ ɛ t ɪ s
+macos m ˈ æ k ˈ O ˈ ɛ s
+ios ˈ I ˈ O ˈ ɛ s
+vscode v ˈ i ˈ ɛ s k ˈ O d
+nodejs n ˈ O d ʤ ˈ A ˈ ɛ s
+typescript t ˈ I p s k ɹ ˌ ɪ p t
+javascript ʤ ˈ ɑ v ə s k ɹ ˌ ɪ p t
+golang ɡ ˈ O l ˌ æ ŋ
+rust ɹ ˈ ʌ s t
+fastapi f ˈ æ s t ˈ A p ˈ i ˈ I
+nextjs n ˈ ɛ k s t ʤ ˈ A ˈ ɛ s
+markdown m ˈ ɑ ɹ k d ˌ W n
+pdf p ˈ i d ˈ i ˈ ɛ f
+mp3 ˈ ɛ m p ˈ i θ ɹ ˈ i
+wav w ˈ A v
+fps ˈ ɛ f p ˈ i ˈ ɛ s
+ram ɹ ˈ æ m
+ssd ˈ ɛ s ˈ ɛ s d ˈ i
+gb ʤ ˈ i b ˈ i
+mb ˈ ɛ m b ˈ i
+kb k ˈ A b ˈ i
+khz k ˈ ɪ l ə h ˌ ɜ ɹ t s
+int8 ˈ ɪ n t ˈ A t
+int4 ˈ ɪ n t f ˈ ɔ ɹ
+fp16 ˈ ɛ f p ˈ i s ˌ ɪ k s t ˈ i n
+fp32 ˈ ɛ f p ˈ i θ ˈ ɜ ɹ t i t ˈ u
+wifi w ˈ I f ˌ I
+vpn v ˈ i p ˈ i ˈ ɛ n
+dns d ˈ i ˈ ɛ n ˈ ɛ s
+cdn s ˈ i d ˈ i ˈ ɛ n
+nas ˈ ɛ n ˈ A ˈ ɛ s
+saas s ˈ æ s
+agent ˈ A ʤ ᵊ n t
+prompt p ɹ ˈ ɑ m p t
+token t ˈ O k ᵊ n
+lora l ˈ ɔ ɹ ə
+kokoro k ˈ O k ˌ ɔ ɹ O
+matcha m ˈ ɑ ʧ ə
+melotts m ˈ ɛ l O t ˈ i t ˈ i ˈ ɛ s
+sherpa ʃ ˈ ɜ ɹ p ə

@@ -1,0 +1,21 @@
+# FRIDAY research-domain pronunciation patch for Kokoro v1.1-zh.
+# Format matches Kokoro's lexicon: word followed by space-separated phonemes.
+# Focus: remote-sensing / deep-learning acronyms and the user's name.
+aoa ˈ A ˈ O ˈ A
+oa ˈ O ˈ A
+ft ˈ ɛ f t ˈ i
+ft-transformer ˈ ɛ f t ˈ i t ɹ æ n s f ˈ ɔ ɹ m ə ɹ
+fttransformer ˈ ɛ f t ˈ i t ɹ æ n s f ˈ ɔ ɹ m ə ɹ
+modis m ˈ O d ɪ s
+ndvi ˈ ɛ n d ˈ i v ˈ i ˈ I
+gnn ʤ ˈ i ˈ ɛ n ˈ ɛ n
+cnn s ˈ i ˈ ɛ n ˈ ɛ n
+mlp ˈ ɛ m ˈ ɛ l p ˈ i
+xgboost ˈ ɛ k s ʤ ˈ i b ˈ u s t
+resnet ɹ ˈ ɛ z n ˌ ɛ t
+shap ʃ ˈ æ p
+gradcam ɡ ɹ ˈ æ d k ˈ æ m
+grad-cam ɡ ɹ ˈ æ d k ˈ æ m
+geoai ʤ ˈ i ˈ O ˈ A ˈ I
+dnngrassland d ˈ i ˈ ɛ n ˈ ɛ n ɡ ɹ ˈ æ s l æ n d
+binhe b ˈ i n h ˈ ɜ

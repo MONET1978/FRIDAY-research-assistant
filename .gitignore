@@ -1,0 +1,14 @@
+# Build output, logs and local test data
+.build/
+*.log
+.DS_Store
+
+# Private local data — never commit
+Resources/chatgpt_classic_profile.json
+Resources/KnowledgeSeed/
+
+# Bundled third-party model weights / large runtime downloads
+# Restore them with: ./Scripts/fetch_resources.sh
+Resources/NeuralTTS/models/
+Resources/NeuralTTS/bin/
+Resources/NeuralASR/models/
